@@ -1,0 +1,445 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Merriweather:wght@400;700&family=Press+Start+2P&family=VT323&display=swap');
+
+/* Page Style Section*/
+
+/* General Page Styling */
+body {
+    background-color: #e8d5ad;
+    font-family: 'Merriweather', Georgia, serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #382b1d;
+    margin: 0;
+    padding: 0;
+}
+
+/* Fantasy Scroll Background - Home and Features */
+.home-page,
+.features-page {
+    background-image: url("images/parchment-scroll.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* Header Styling */
+header {
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.45),
+        rgba(0, 0, 0, 0.45)
+    ), url("images/embers.gif");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: white;
+    padding: 15px 30px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    min-height: 100px;
+}
+
+/* Navigation Menu */
+nav ul {
+    list-style-type: none;
+    display: flex;
+    gap: 30px; /* More space between navigation links */
+    margin: 0;
+    padding: 0;
+}
+
+/* Navigation Menu Styling */
+nav a {
+    font-family: 'Press Start 2P', monospace;
+    font-size: 15px;
+    font-weight: normal;
+    color: white;
+    text-decoration: none;
+
+    display: inline-block;
+    padding: 14px 18px;
+
+    border: 2px solid transparent;
+    border-radius: 5px;
+
+    transition: transform 0.3s ease,
+                color 0.3s ease,
+                background-color 0.3s ease,
+                border-color 0.3s ease;
+}
+
+/* Navigation Hover Effect */
+nav a:hover {
+    color: #39ff14;
+    background-color: #333333;
+    border: 2px solid #39ff14;
+
+    transform: scale(1.12);
+}
+
+/* Navigation Active */
+nav a:active {
+    background-color: #555555;
+    transform: scale(0.98);
+}
+
+/* Navigation Keyboard Focus */
+nav a:focus-visible {
+    outline: 2px solid white;
+    outline-offset: 4px;
+}
+
+/* Main Content */
+main {
+    padding: 20px;
+}
+
+/* Home Page Layout */
+main section {
+    background-color: #f3e5c5;
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 1px solid #b69a6a;
+    box-shadow: 2px 3px 8px rgba(80, 55, 25, 0.2);
+}
+
+/* Home Page Centered Layout */
+.home-layout {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+
+    max-width: 1500px;
+    margin: 0 auto;
+
+    align-items: start;
+}
+
+/* Home Page Information Boxes */
+.home-layout section {
+    width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 0;
+}
+/* Images */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Home Page Image Styling */
+.home-layout img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Individual Home Page Images */
+main > img {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    margin: 20px auto;
+}
+
+/* Features Page Grid */
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1500px;
+    margin: 0 auto;
+}
+
+@media (max-width: 700px) {
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Features Page Sections */
+.features-grid section {
+    margin-bottom: 0;
+}
+
+/* Center Images on Features Page */
+.features-grid img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Order Page Styling */
+.order-content section {
+    max-width: 900px;
+    margin: 20px auto;
+}
+
+/* Order Page Links */
+main a {
+    color: #333333;
+    text-decoration: none;
+}
+
+/* Center Game-Bit Website Logo */
+.website-logo {
+    display: block;
+    width: fit-content;
+    max-width: 100%;
+    margin: 20px auto;
+}
+
+/* Website Logo Image */
+.website-logo img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+main a:hover {
+    color: #777777;
+    text-decoration: underline;
+}
+
+main a:focus {
+    outline: 2px solid #333333;
+}
+
+/* Footer GIF Background */
+footer {
+    background-image: url("images/bonfire.gif");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+
+    border-top: 2px solid #000000;
+}
+
+/* Footer Text */
+footer p {
+    color: white;
+    font-weight: bold;
+    text-align: center;
+    margin: 0;
+    text-shadow: 2px 2px 4px black;
+}
+
+/* Dark Background for Order Page */
+.order-content {
+    background-color: #111111;
+    color: #ffffff;
+    padding: 25px;
+}
+
+.order-content a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+.order-content a:focus {
+    outline: 2px solid #39ff14;
+}
+
+.order-content section {
+    background-color: #1e1e1e;
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 1px solid #444444;
+    border-radius: 8px;
+}
+
+/* Home Page Image Sizing */
+.home-image {
+    display: block;
+    width: 100%;
+    max-width: 700px;
+    height: auto;
+    object-fit: contain;
+    margin: 20px auto;
+}
+
+/* Home Page Links */
+.home-links {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 40px;
+    text-align: center;
+}
+
+.home-links h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.home-links a {
+    display: inline-block;
+    margin: 10px 15px;
+    font-weight: bold;
+}
+
+/* Order Page Three-Column Layout */
+.order-content {
+    display: grid;
+    grid-template-columns: 240px minmax(0, 1000px) 240px;
+    justify-content: center;
+    align-items: start;
+    gap: 25px;
+}
+
+/* Main Order Sections */
+.order-sections {
+    min-width: 0;
+}
+
+/* GIF Images on Both Sides */
+.order-gifs {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    align-items: center;
+
+    /* Keep GIFs visible while scrolling */
+    position: sticky;
+    top: 20px;
+}
+
+/* GIF Image Styling */
+.order-gifs img {
+    width: 220px;
+    height: auto;
+    max-width: 100%;
+    border: 2px solid #444444;
+    border-radius: 5px;
+}
+
+/* GIF Hover Effect */
+.order-gifs a:hover img {
+    border-color: #39ff14;
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+/* GIF Hover Effect */
+.order-gifs a:hover img {
+    border-color: #39ff14;
+    transform: scale(1.05);
+}
+
+/* Smaller Screens */
+@media (max-width: 1100px) {
+    .order-content {
+        grid-template-columns: 1fr;
+    }
+
+    .order-gifs {
+        position: static;
+        flex-direction: row;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .order-gifs img {
+        width: 150px;
+    }
+}
+
+/* Font Section */
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Cinzel', Georgia, serif;
+    font-weight: 700;
+    color: #542323;
+    margin-bottom: 15px;
+}
+
+/* Main Heading */
+h1 {
+    font-size: 32px;
+    text-align: center;
+}
+
+/* Section Headings */
+h2 {
+    font-size: 24px;
+    text-align: center;
+}
+
+/* Smaller Headings */
+h3 {
+    font-size: 20px;
+}
+
+/* Paragraph Styling */
+p {
+    font-size: 16px;
+    line-height: 1.6;
+    max-width: 100ch;
+    text-align: center;
+}
+
+/* Features Page Paragraphs */
+.features-grid p {
+    text-align: left;
+    max-width: 70ch;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Features Page Images */
+.features-grid img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 25px auto;
+}
+
+/* Special Text Styling */
+.highlight {
+    color: #8b2222;
+    font-weight: bold;
+    font-style: italic;
+}
+
+/* Centered Text */
+footer p {
+    text-align: center;
+    font-size: 14px;
+}
+
+/* Order Page - Game-Bit Digital Style */
+
+.order-content p {
+    font-family: 'VT323', monospace;
+    font-size: 22px;
+    line-height: 1.5;
+    color: #39ff14;
+}
+
+.order-content h1,
+.order-content h2,
+.order-content h3,
+.order-content h4,
+.order-content h5,
+.order-content h6 {
+    font-family: 'Press Start 2P', monospace;
+    font-size: 16px;
+    line-height: 1.8;
+    color: white;
+}
+
+.order-content a {
+    font-family: 'VT323', monospace;
+    font-size: 22px;
+    color: #16E016;
+}
